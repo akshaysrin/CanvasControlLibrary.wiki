@@ -1,2 +1,1 @@
-I would like to dedicate this invention of mine in memory of the hero John Galt from the novel Atlas Shrugged by Ayn Rand.  Read it and understand what happened and is happening to America and the world it controls <img align="top" alt="Smile | &lt;img src=" src="http://www.codeproject.com/script/Forums/Images/smiley_smile.gif" />.
-[Canvas Control Library Article on CodeProject](http://www.codeproject.com/Articles/410856/Canvas-Control-Library-and-New-Forms-Based-System)
+Made this when I had a lot of free time.
